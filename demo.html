@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style></style>
+  </head>
+  <body>
+    <input type="password" id="pwd" placeholder="Password" />
+    <input
+      type="checkbox"
+      onclick="pwd.type = this.checked ? 'text' : 'password'"
+    />
+
+    <hr />
+
+    <button onclick="document.body.style.background='lightblue'">
+      Change Background
+    </button>
+    <hr />
+    <div id="box" style="display: none; border: 1px solid #ccc; padding: 10px">
+      Hello World
+    </div>
+    <button
+      onclick="box.style.display = box.style.display === 'none' ? 'block' : 'none'"
+    >
+      Toggle Box
+    </button>
+
+    <hr />
+
+    <p id="msg">Old Text</p>
+    <button onclick="msg.innerText='New Text'">Change Text</button>
+
+    <hr />
+
+    <img id="photo" src="img1.jpg" width="100" />
+    <button onclick="photo.src='img2.jpg'">Change Image</button>
+
+    <hr />
+
+    <input type="text" id="name" placeholder="Enter name" />
+    <button onclick="name.style.background='yellow'">Highlight</button>
+
+    <hr />
+
+    <button onclick="alert('Hello!')">Alert</button>
+    <button onclick="confirm('Are you sure?')">Confirm</button>
+    <button onclick="prompt('Enter your name:')">Prompt</button>
+
+    <hr />
+
+    <input type="text" id="input1" placeholder="Type here" />
+    <button onclick="input1.disabled = !input1.disabled">
+      Enable / Disable
+    </button>
+
+    <hr />
+
+    <p
+      onmouseover="this.style.color='red'"
+      onmouseout="this.style.color='blue'"
+    >
+      Hover over me
+    </p>
+
+    <hr />
+
+    <input
+      type="text"
+      oninput="this.value=this.value.toUpperCase()"
+      placeholder="Type Uppercase"
+    />
+
+    <hr />
+
+    <input type="text" id="txt" oninput="count.innerText=this.value.length" />
+    <span id="count">0</span> characters
+
+    <hr />
+
+    <p id="para">This is text</p>
+    <button onclick="para.style.fontSize='20px'">Bigger</button>
+    <button onclick="para.style.color='blue'">Blue</button>
+
+    <hr />
+
+    <button onclick="window.scrollTo(0,0)">Scroll to Top</button>
+    <button onclick="window.scrollTo(0,document.body.scrollHeight)">
+      Scroll to Bottom
+    </button>
+
+    <hr />
+
+    <input type="number" id="a" /> +
+    <input type="number" id="b" />
+    <button onclick="result.innerText = +a.value + +b.value">=</button>
+    <span id="result"></span>
+
+    <hr />
+
+    <input type="number" id="c" oninput="result1.innerText = (+c.value || 0) + (+d.value || 0)"> +
+<input type="number" id="d" oninput="result1.innerText = (+c.value || 0) + (+d.value || 0)">
+= <span id="result1"></span>
+
+    <hr/>
+
+    <button onclick="document.body.classList.toggle('dark')">
+      Toggle Theme
+    </button>
+
+    <style>
+      .dark {
+        background: #222;
+        color: #fff;
+      }
+    </style>
+  </body>
+</html>
